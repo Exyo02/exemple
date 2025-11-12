@@ -1,0 +1,11 @@
+﻿@page "/counter2"
+@page "/counter2/{NewId:int}"
+
+<PageTitle>Counter</PageTitle>
+
+<h1>Counter</h1>
+
+<p role="status">Current count: @currentCount</p>
+<p>Paramètre : @NewId</p>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
